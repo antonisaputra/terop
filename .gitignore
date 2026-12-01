@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Android / Gradle generated build artifacts (tetap commit folder android/ kecuali build & local.properties)
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties
+*.iml
+.idea/
+
+# Environment & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
